@@ -19,7 +19,7 @@
     "@rollup/plugin-node-resolve": "^16.1.0",
     "ava": "^8.6.0",
     "playwright": "^1.66.1",
-    "rollup": "^5.0.4",
+    "rollup": "^5.1.0",
     "rollup-plugin-license": "^3.7.2",
     "rollup-plugin-terser": "^7.0.2",
     "standard": "^17.1.2"
